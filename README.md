@@ -15,7 +15,7 @@ I started my career designing industrial equipment as a mechanical designer, the
 
 ## 🛠️ Tech
 
-**Back-end:** Java · Python (Django) · PHP (Laravel) · Node.js
+**Back-end:** Java · Python (Django, FastAPI) · PHP (Laravel) · Node.js
 **Front-end:** React · TypeScript · Tailwind CSS
 **Data & ML:** Hadoop MapReduce · Apache Spark · Pandas · PyTorch · Keras · TensorFlow
 **Tools:** Git · Docker · Linux · Streamlit
@@ -30,8 +30,11 @@ I started my career designing industrial equipment as a mechanical designer, the
 | [**Open Flights App**](https://github.com/rpgouveia/open-flights-app) | Global air-route network as a directed graph: shortest paths and centrality, all algorithms hand-written | Python · Streamlit |
 | [**Spark Transaction Analysis**](https://github.com/rpgouveia/bigdata_spark_financial_transaction_analysis) | ~500k financial transactions analyzed twice (RDD vs. DataFrame), including a fraud-risk pipeline | Java · Apache Spark |
 | [**Hadoop Transaction Analysis**](https://github.com/rpgouveia/bigdata_hadoop_financial_transaction_analysis) | The same analyses as chained MapReduce jobs, with custom Writables and combiners | Java · Hadoop |
-| [**HortIA**](https://github.com/rpgouveia/REPO-HORTIA) | _One-line description_ | _Stack_ |
+| [**HortIA**](https://github.com/rpgouveia/hort-ia) | AI module for a community-garden app: pest detection from photos, crop recommendations, a chat assistant and produce price forecasts, served as a REST API to a Spring Boot back-end | Python · FastAPI · PyTorch · OpenCV · Docker |
+
+<!-- Add to the table above once the repository link is known:
 | [**Wound 3D Reconstruction**](https://github.com/rpgouveia/REPO-FERIDAS) | Photogrammetry pipeline for 3D wound models with thermal texture mapping (research grant) | Meshroom · Python |
+-->
 
 ---
 
