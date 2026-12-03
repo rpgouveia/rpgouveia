@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Renato Gouveia 👋
 
-<!--
-**rpgouveia/rpgouveia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer with a mechanical engineering background** — Curitiba, Brazil.
 
-Here are some ideas to get you started:
+I started my career designing industrial equipment as a mechanical designer, then moved into software. Today I study Computer Science at PUCPR and build web applications, data pipelines and computer vision tools, bringing an engineer's habit of modeling a problem before solving it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Previously **Full Stack Developer at 112H Group** — React, Node.js, Django and computer vision
+- 🔬 Research grant (PIBITI) on **3D wound reconstruction with photogrammetry**
+- 🌎 Portuguese (native) · English (advanced) · French (intermediate)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-renato--gouveia-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renato-gouveia)
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-rpgouveia.github.io-222?logo=githubpages&logoColor=white)](https://rpgouveia.github.io) -->
+
+---
+
+## 🛠️ Tech
+
+**Back-end:** Java · Python (Django) · PHP (Laravel) · Node.js
+**Front-end:** React · TypeScript · Tailwind CSS
+**Data & ML:** Hadoop MapReduce · Apache Spark · Pandas · PyTorch · Keras · TensorFlow
+**Tools:** Git · Docker · Linux · Streamlit
+
+---
+
+## 📌 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Framework RME**](https://github.com/rpgouveia/framework-rme) | Risk management for AI systems: registry, mitigations, evidence and an append-only audit trail | Laravel · React · TypeScript · Docker |
+| [**Open Flights App**](https://github.com/rpgouveia/open-flights-app) | Global air-route network as a directed graph: shortest paths and centrality, all algorithms hand-written | Python · Streamlit |
+| [**Spark Transaction Analysis**](https://github.com/rpgouveia/bigdata_spark_financial_transaction_analysis) | ~500k financial transactions analyzed twice (RDD vs. DataFrame), including a fraud-risk pipeline | Java · Apache Spark |
+| [**Hadoop Transaction Analysis**](https://github.com/rpgouveia/bigdata_hadoop_financial_transaction_analysis) | The same analyses as chained MapReduce jobs, with custom Writables and combiners | Java · Hadoop |
+| [**HortIA**](https://github.com/rpgouveia/REPO-HORTIA) | _One-line description_ | _Stack_ |
+| [**Wound 3D Reconstruction**](https://github.com/rpgouveia/REPO-FERIDAS) | Photogrammetry pipeline for 3D wound models with thermal texture mapping (research grant) | Meshroom · Python |
+
+---
+
+<details>
+<summary>🇧🇷 <b>Versão em português</b></summary>
+
+<br>
+
+**Desenvolvedor full stack com formação em Engenharia Mecânica**, em Curitiba.
+
+Comecei a carreira como projetista mecânico de equipamentos industriais e depois migrei para software. Hoje curso Ciência da Computação na PUCPR e desenvolvo aplicações web, pipelines de dados e ferramentas de visão computacional, levando da engenharia o hábito de modelar o problema antes de resolvê-lo.
+
+- 💼 Fui **Desenvolvedor Full Stack na 112H Group**: React, Node.js, Django e visão computacional
+- 🔬 Bolsista PIBITI em **reconstrução 3D de feridas por fotogrametria**
+- 🌎 Português (nativo) · Inglês (avançado) · Francês (intermediário)
+
+Os projetos em destaque estão na tabela acima.
+
+</details>
