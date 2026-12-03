@@ -6,7 +6,8 @@ I started my career designing industrial equipment as a mechanical designer, the
 
 - 💼 Previously **Full Stack Developer at 112H Group** — React, Node.js, Django and computer vision
 - 📄 Co-author of a peer-reviewed paper on **semantic segmentation for urban accessibility** ([Ingenius, 2026](https://doi.org/10.17163/ings.n35.2026.09))
-- 🔬 Research grants (PIBITI) in computer vision: semantic segmentation and 3D wound reconstruction with photogrammetry
+- 📝 Co-author of a second paper, on contactless 3D wound measurement, currently under review
+- 🔬 Two PIBITI research grants in computer vision: semantic segmentation and 3D wound measurement
 - 🌎 Portuguese (native) · English (advanced) · French (intermediate)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-renato--gouveia-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renato-gouveia)
@@ -29,14 +30,11 @@ I started my career designing industrial equipment as a mechanical designer, the
 |---|---|---|
 | [**Framework RME**](https://github.com/rpgouveia/framework-rme) | Risk management for AI systems: registry, mitigations, evidence and an append-only audit trail | Laravel · React · TypeScript · Docker |
 | [**Semantic Segmentation for Urban Accessibility**](https://github.com/rpgouveia/pucpr_pibiti_semantic_segmentation) | Segmentation of wheelchairs, walkers, canes and sidewalks in 22 classes, trained on synthetic data; mIoU 0.84 with DeepLabv3+. Published paper | Python · TensorFlow · OpenCV |
+| **Contactless Wound Measurement** | 3D wound models from photos, with a thermal overlay, metric scale from ArUco markers and color-based segmentation; 34 cm² surface area measured in a clinical case. Paper under review | Photogrammetry · Meshroom · MeshLab · Thermal imaging |
 | [**HortIA**](https://github.com/rpgouveia/hort-ia) | AI module for a community-garden app: pest detection from photos, crop recommendations, a chat assistant and produce price forecasts, served as a REST API to a Spring Boot back-end | Python · FastAPI · PyTorch · OpenCV · Docker |
 | [**Open Flights App**](https://github.com/rpgouveia/open-flights-app) | Global air-route network as a directed graph: shortest paths and centrality, all algorithms hand-written | Python · Streamlit |
 | [**Spark Transaction Analysis**](https://github.com/rpgouveia/bigdata_spark_financial_transaction_analysis) | ~500k financial transactions analyzed twice (RDD vs. DataFrame), including a fraud-risk pipeline | Java · Apache Spark |
 | [**Hadoop Transaction Analysis**](https://github.com/rpgouveia/bigdata_hadoop_financial_transaction_analysis) | The same analyses as chained MapReduce jobs, with custom Writables and combiners | Java · Hadoop |
-
-<!-- Add to the table above once the repository link is known:
-| [**Wound 3D Reconstruction**](https://github.com/rpgouveia/REPO-FERIDAS) | Photogrammetry pipeline for 3D wound models with thermal texture mapping (research grant) | Meshroom · Python |
--->
 
 ---
 
@@ -51,7 +49,8 @@ Comecei a carreira como projetista mecânico de equipamentos industriais e depoi
 
 - 💼 Fui **Desenvolvedor Full Stack na 112H Group**: React, Node.js, Django e visão computacional
 - 📄 Coautor de artigo revisado por pares sobre **segmentação semântica para acessibilidade urbana** ([Ingenius, 2026](https://doi.org/10.17163/ings.n35.2026.09))
-- 🔬 Bolsista PIBITI em visão computacional: segmentação semântica e reconstrução 3D de feridas por fotogrametria
+- 📝 Coautor de um segundo artigo, sobre medição 3D de feridas sem contato, em análise
+- 🔬 Duas bolsas PIBITI em visão computacional: segmentação semântica e medição 3D de feridas
 - 🌎 Português (nativo) · Inglês (avançado) · Francês (intermediário)
 
 Os projetos em destaque estão na tabela acima.
