@@ -11,7 +11,7 @@ I started my career designing industrial equipment as a mechanical designer, the
 - 🌎 Portuguese (native) · English (advanced) · French (intermediate)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-renato--gouveia-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renato-gouveia)
-<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-rpgouveia.github.io-222?logo=githubpages&logoColor=white)](https://rpgouveia.github.io) -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-rpgouveia.github.io-222?logo=githubpages&logoColor=white)](https://rpgouveia.github.io)
 
 ---
 
